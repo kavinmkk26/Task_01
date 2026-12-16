@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and identify 3 unique assets,Accepted: 24 records; 3 unique assets.,PASS,validation_log.txt: T01; input_practice_data.csv
+T02,Missing or empty input,Reject empty input,Rejected: input is empty or missing.,PASS,validation_log.txt: T02; empty input test
+T03,Constraint violation,Reject severity outside low/medium/high,Rejected: invalid severity 'critical' at data row 1.,PASS,validation_log.txt: T03; synthetic invalid severity test

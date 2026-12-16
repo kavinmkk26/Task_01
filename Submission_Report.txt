@@ -1,0 +1,25 @@
+TASK 01 – INVENTORY LAB ASSETS
+Security Analyst Internship | Submission Report
+
+Objective
+Prepare an asset register using only the fictional assets supplied in the practice data.
+
+Input
+The supplied task PDF contains 24 event records with six fields. Three distinct asset identifiers are present: LAB-01, LAB-02 and LAB-03.
+
+Output
+The asset register contains one row per distinct asset, the number of event records associated with it, observed service/severity/event-type/decision values, and an owner field.
+
+Important data limitation
+No owner field or owner mapping appears in the supplied input or data dictionary. The register records “Not supplied” for each owner. This preserves source accuracy and identifies information required from the task provider.
+
+Validation
+T01 normal input: accepted 24 records and identified 3 unique assets.
+T02 empty input: correctly rejected.
+T03 constraint violation: correctly rejected the synthetic severity value “critical”; allowed values are low, medium and high.
+
+Reproducibility
+Run `python build_asset_register.py` from this folder using Python 3. The script uses only the Python standard library.
+
+Limitations
+The source is an event dataset, not a full hardware inventory. Serial numbers, models, locations and named owners were not supplied and have not been fabricated.

@@ -1,0 +1,4 @@
+﻿asset_id,owner,event_record_count,services_observed,severities_observed,event_types_observed,decisions_observed,notes
+LAB-01,Not supplied,8,Consultation; Installation,high; low; medium,access_denied; configuration_change; login,allow; deny; review,Fictional practice asset; owner not present in supplied data
+LAB-02,Not supplied,10,Consultation; Installation; Repair,high; low,access_denied; configuration_change; login,allow; deny; review,Fictional practice asset; owner not present in supplied data
+LAB-03,Not supplied,6,Installation; Repair,high; low; medium,access_denied; configuration_change; login,allow; deny; review,Fictional practice asset; owner not present in supplied data

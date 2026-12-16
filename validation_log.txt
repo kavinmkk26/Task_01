@@ -1,0 +1,21 @@
+TASK 01 - INVENTORY LAB ASSETS | VALIDATION LOG
+All inputs are fictional practice data.
+
+T01 - Normal input
+Expected: Accept 24 records and identify 3 unique assets
+Observed: Accepted: 24 records; 3 unique assets.
+Result: PASS
+Evidence: validation_log.txt: T01; input_practice_data.csv
+
+T02 - Missing or empty input
+Expected: Reject empty input
+Observed: Rejected: input is empty or missing.
+Result: PASS
+Evidence: validation_log.txt: T02; empty input test
+
+T03 - Constraint violation
+Expected: Reject severity outside low/medium/high
+Observed: Rejected: invalid severity 'critical' at data row 1.
+Result: PASS
+Evidence: validation_log.txt: T03; synthetic invalid severity test
+
